@@ -11,7 +11,7 @@
     <PackageVersion Include="NLog" Version="6.2.2" />
     <PackageVersion Include="NServiceBus" Version="10.2.10" />
     <PackageVersion Include="Serilog" Version="4.4.2" />
-    <PackageVersion Include="Splat" Version="22.1.1" />
+    <PackageVersion Include="Splat" Version="23.0.0" />
     <PackageVersion Include="System.Configuration.ConfigurationManager" Version="11.0.0" />
     <PackageVersion Include="System.Diagnostics.TraceSource" Version="4.3.0" />
     <!-- the TUnit metapackage is not used since it brings in a Mono.Cecil that conflicts with the Cecil used by Fody -->
